@@ -62,6 +62,10 @@
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\sectionmark}[1]{\markboth{\thesection. #1}{}}
 
+% Chemin du fichier depuis la racine du dépôt, en petit en bas de chaque page.
+% \jobname suit le nom du fichier compilé.
+\providecommand{\dossierpdf}{SPC}
+\AddToHook{shipout/foreground}{\put(\dimexpr 2.1cm\relax,\dimexpr 19pt-\paperheight\relax){\tiny\ttfamily\color{gray}000\_OI/\dossierpdf/\jobname.pdf}}
 \begin{document}
 
 %======================== COUVERTURE ========================

@@ -87,6 +87,7 @@ def build():
     banque, tot = tex_banque()
     src = r'''\documentclass[10pt,a4paper]{article}
 \input{commun.tex}
+\renewcommand{\dossierpdf}{SPC/Formateur}
 \usepackage{colortbl}
 \pied{Journée du 25/11/2026 · Trame de 8 h 20 et réserves · formateur}
 \begin{document}

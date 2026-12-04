@@ -22,6 +22,10 @@
 \setlist{nosep,leftmargin=12pt,label=\textcolor{cyan}{\textbullet}}
 \newcommand{\titre}[1]{\vspace{3pt}{\color{uimm}\large\bfseries #1}\par\vspace{-3pt}{\color{cyan}\rule{\linewidth}{1.2pt}}\par\vspace{-2pt}}
 \tcbset{boite/.style={colback=fond,colframe=uimm,boxrule=0.6pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt}}
+% Chemin du fichier depuis la racine du dépôt, en petit en bas de chaque page.
+% \jobname suit le nom du fichier compilé.
+\providecommand{\dossierpdf}{SPC/Activites}
+\AddToHook{shipout/foreground}{\put(\dimexpr 13mm\relax,\dimexpr 19pt-\paperheight\relax){\tiny\ttfamily\color{gray}000\_OI/\dossierpdf/\jobname.pdf}}
 \begin{document}
 
 \begin{tcolorbox}[colback=uimm,colframe=uimm,arc=2pt,left=4pt,right=8pt,top=4pt,bottom=4pt]

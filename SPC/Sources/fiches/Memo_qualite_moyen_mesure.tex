@@ -30,6 +30,10 @@
 #1
 \end{tikzpicture}\\[-1pt]{\scriptsize\bfseries #2}\\[-1pt]{\scriptsize #3}}
 \newcommand{\pt}[2]{\fill[ko] (#1,#2) circle (0.13);}
+% Chemin du fichier depuis la racine du dépôt, en petit en bas de chaque page.
+% \jobname suit le nom du fichier compilé.
+\providecommand{\dossierpdf}{SPC/Activites}
+\AddToHook{shipout/foreground}{\put(\dimexpr 13mm\relax,\dimexpr 8pt-\paperheight\relax){\tiny\ttfamily\color{gray}000\_OI/\dossierpdf/\jobname.pdf}}
 \begin{document}
 
 \begin{tcolorbox}[colback=uimm,colframe=uimm,arc=2pt,left=4pt,right=8pt,top=4pt,bottom=4pt]

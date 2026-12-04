@@ -157,6 +157,7 @@ Une cote de mon poste a une tolérance de \champ{18mm} mm : je la contrôle avec
 
 FORMATEUR = r'''\documentclass[10pt,a4paper]{article}
 \input{trame.tex}
+\renewcommand{\dossierpdf}{SPC/Formateur}
 \pied{Journée du 25/11/2026 · Trames terrain · repères du formateur}
 \begin{document}
 \thispagestyle{fancy}
